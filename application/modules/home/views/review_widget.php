@@ -46,7 +46,7 @@
                 R
               </div>
               <div>
-                <h3 class="review-client-name mb-0">Rahul Sharma</h3>
+                <span class="review-client-name mb-0">Rahul Sharma, </span>
                 <span class="review-client-city">Noida</span>
               </div>
             </div>
@@ -77,7 +77,7 @@
                 P
               </div>
               <div>
-                <h3 class="review-client-name mb-0">Priya Mehta</h3>
+                <span class="review-client-name mb-0">Priya Mehta, </span>
                 <span class="review-client-city">Bangalore</span>
               </div>
             </div>
@@ -108,7 +108,7 @@
                 A
               </div>
               <div>
-                <h3 class="review-client-name mb-0">Amit Verma</h3>
+                <span class="review-client-name mb-0">Amit Verma, </span>
                 <span class="review-client-city">Pune</span>
               </div>
             </div>
@@ -139,7 +139,7 @@
                 S
               </div>
               <div>
-                <h3 class="review-client-name mb-0">Sneha Gupta</h3>
+                <span class="review-client-name mb-0">Sneha Gupta, </span>
                 <span class="review-client-city">Delhi</span>
               </div>
             </div>
@@ -170,7 +170,7 @@
                 V
               </div>
               <div>
-                <h3 class="review-client-name mb-0">Vikram Singh</h3>
+                <span class="review-client-name mb-0">Vikram Singh, </span>
                 <span class="review-client-city">Mumbai</span>
               </div>
             </div>
@@ -201,7 +201,7 @@
                 A
               </div>
               <div>
-                <h3 class="review-client-name mb-0">Ananya Roy</h3>
+                <span class="review-client-name mb-0">Ananya Roy, </span>
                 <span class="review-client-city">Kolkata</span>
               </div>
             </div>
