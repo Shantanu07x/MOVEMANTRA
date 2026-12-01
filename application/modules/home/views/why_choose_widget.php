@@ -11,9 +11,9 @@
         <span class="text-uppercase text-secondry section-tag-title">WHY CHOOSE US</span>
         <span class="header-line right-line"></span>
       </div>
-      <h2 class="fw-extrabold text-dark-navy display-6 mb-3">
+      <h3 class="fw-extrabold text-dark-navy display-6 mb-3">
         Why Choose MoveMantra Packers and Movers?
-      </h2>
+      </h3>
     </div>
 
     <!-- Intro Paragraphs -->
@@ -38,7 +38,7 @@
             <div class="why-choose-icon-box rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
               <i class="bi bi-award-fill fs-4"></i>
             </div>
-            <h3 class="fs-5 fw-bold text-dark-navy mb-0"><?= $yearsExperience ?> Years of Experience</h3>
+            <span class="fs-5 fw-bold text-dark-navy mb-0"><?= $yearsExperience ?> Years of Experience</span>
           </div>
           <p class="text-secondary small mb-0 lh-base">
             More than a decade of experience with different types of relocation.
@@ -53,7 +53,7 @@
             <div class="why-choose-icon-box rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
               <i class="bi bi-people-fill fs-4"></i>
             </div>
-            <h3 class="fs-5 fw-bold text-dark-navy mb-0"><?= $happyClients ?> Happy Customers</h3>
+            <span class="fs-5 fw-bold text-dark-navy mb-0"><?= $happyClients ?> Happy Customers</span>
           </div>
           <p class="text-secondary small mb-0 lh-base">
             Tens of thousands of families and businesses use our services.
@@ -68,7 +68,7 @@
             <div class="why-choose-icon-box rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
               <i class="bi bi-geo-alt-fill fs-4"></i>
             </div>
-            <h3 class="fs-5 fw-bold text-dark-navy mb-0"><?= $citiesCovered ?> Cities Covered</h3>
+            <span class="fs-5 fw-bold text-dark-navy mb-0"><?= $citiesCovered ?> Cities Covered</span>
           </div>
           <p class="text-secondary small mb-0 lh-base">
             Moving services in a large network of Indian cities.
@@ -83,7 +83,7 @@
             <div class="why-choose-icon-box rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
               <i class="bi bi-clock-history fs-4"></i>
             </div>
-            <h3 class="fs-5 fw-bold text-dark-navy mb-0"><?= $satisfactionRate ?> On-Time Delivery</h3>
+            <span class="fs-5 fw-bold text-dark-navy mb-0"><?= $satisfactionRate ?> On-Time Delivery</span>
           </div>
           <p class="text-secondary small mb-0 lh-base">
             The high level of planned schedules and proper coordination.
@@ -98,7 +98,7 @@
             <div class="why-choose-icon-box rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
               <i class="bi bi-headset fs-4"></i>
             </div>
-            <h3 class="fs-5 fw-bold text-dark-navy mb-0">24/7 Customer Support</h3>
+            <span class="fs-5 fw-bold text-dark-navy mb-0">24/7 Customer Support</span>
           </div>
           <p class="text-secondary small mb-0 lh-base">
             Assistance whenever you need help.
@@ -113,7 +113,7 @@
             <div class="why-choose-icon-box rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
               <i class="bi bi-diagram-3-fill fs-4"></i>
             </div>
-            <h3 class="fs-5 fw-bold text-dark-navy mb-0">Customer-Focused Planning</h3>
+            <span class="fs-5 fw-bold text-dark-navy mb-0">Customer-Focused Planning</span>
           </div>
           <p class="text-secondary small mb-0 lh-base">
             Our moving assessment takes into account the distance, belongings, accessibility and the requirements of the service.
@@ -142,9 +142,9 @@
           <span class="text-uppercase text-secondry section-tag-title">HOW IT WORKS</span>
           <span class="header-line right-line"></span>
         </div>
-        <h3 class="fw-extrabold text-dark-navy display-6 mb-2">
+        <span class="fw-extrabold text-dark-navy display-6 mb-2">
           How It Works
-        </h3>
+        </span>
         <p class="text-secondary fs-6 mb-0">
           We make your moving easy as follows:
         </p>
