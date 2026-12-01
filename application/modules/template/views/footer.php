@@ -152,8 +152,8 @@ $floatingWhatsappLink = !empty($whatsapphtml)
       <!-- Column 2: Quick Links -->
       <div class="col-xl-2 col-lg-2 col-md-3 col-6">
         <div class="footer-widget">
-          <h3 class="footer-widget-title text-white fw-bold mb-3 pb-2 position-relative fs-5">QUICK LINKS</h3>
-          <ul class="list-unstyled d-flex flex-column gap-2 mb-0 footer-link-list">
+          <span class="footer-widget-title text-white fw-bold mb-3 pb-2 position-relative fs-5">QUICK LINKS</span>
+          <ul class="list-unstyled d-flex flex-column gap-2 mb-0 footer-link-list pt-3">
             <li><a href="<?= site_url() ?>" class="text-white-50 text-decoration-none small d-flex align-items-center gap-2"><i class="bi bi-chevron-right text-primary-light"></i> Home</a></li>
             <li><a href="<?= site_url('about-us') ?>" class="text-white-50 text-decoration-none small d-flex align-items-center gap-2"><i class="bi bi-chevron-right text-primary-light"></i> About Us</a></li>
             <li><a href="<?= site_url('our-branches') ?>" class="text-white-50 text-decoration-none small d-flex align-items-center gap-2"><i class="bi bi-chevron-right text-primary-light"></i> Network</a></li>
@@ -168,8 +168,8 @@ $floatingWhatsappLink = !empty($whatsapphtml)
       <!-- Column 3: Our Services -->
       <div class="col-xl-3 col-lg-3 col-md-3 col-6">
         <div class="footer-widget">
-          <h3 class="footer-widget-title text-white fw-bold mb-3 pb-2 position-relative fs-5">OUR SERVICES</h3>
-          <ul class="list-unstyled d-flex flex-column gap-2 mb-0 footer-link-list">
+          <span class="footer-widget-title text-white fw-bold mb-3 pb-2 position-relative fs-5">OUR SERVICES</span>
+          <ul class="list-unstyled d-flex flex-column gap-2 mb-0 footer-link-list pt-3">
             <li><a href="<?= site_url('home-relocation') ?>" class="text-white-50 text-decoration-none small d-flex align-items-center gap-2"><i class="bi bi-house-gear text-primary-light"></i> Home Relocation</a></li>
             <li><a href="<?= site_url('office-relocation') ?>" class="text-white-50 text-decoration-none small d-flex align-items-center gap-2"><i class="bi bi-building-gear text-primary-light"></i> Office Relocation</a></li>
             <li><a href="<?= site_url('car-transportation') ?>" class="text-white-50 text-decoration-none small d-flex align-items-center gap-2"><i class="bi bi-car-front text-primary-light"></i> Car Transportation</a></li>
@@ -186,8 +186,8 @@ $floatingWhatsappLink = !empty($whatsapphtml)
       <!-- Column 4: Contact Us & Promise Badge -->
       <div class="col-xl-3 col-lg-3 col-md-6 col-12">
         <div class="footer-widget">
-          <h3 class="footer-widget-title text-white fw-bold mb-3 pb-2 position-relative fs-5">CONTACT US</h3>
-          <div class="row g-3 align-items-center">
+          <span class="footer-widget-title text-white fw-bold mb-3 pb-2 position-relative fs-5">CONTACT US</span>
+          <div class="row g-3 align-items-center pt-3">
             <div class="col-6 col-md-12">
               <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
                 <li>
