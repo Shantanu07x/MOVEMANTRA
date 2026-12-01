@@ -230,7 +230,7 @@
         <i class="bi bi-info-circle-fill fs-4 text-secondry"></i>
       </div>
       <div>
-        <h6 class="fw-bold text-dark-navy mb-1 fs-6">Need an Exact Customized Quotation?</h6>
+        <h4 class="fw-bold text-dark-navy mb-1 fs-6">Need an Exact Customized Quotation?</h4>
         <p class="extra-small text-secondary mb-0">Actual shifting charges depend on inventory volume, distance, packing layer quality, and floor height.</p>
       </div>
     </div>
