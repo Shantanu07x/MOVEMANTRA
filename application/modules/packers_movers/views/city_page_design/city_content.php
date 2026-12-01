@@ -55,7 +55,7 @@ if (strtolower($city) == "") {
 
       <p><q>That made us feel that our belongings were in safe hands</q>, the customer shared with us after shifting. It is such feedback which makes us proud.</p>
 
-      <h5>Why Customers Choose MoveMantra Packers and Movers in $city?</h5>
+      <h3>Why Customers Choose MoveMantra Packers and Movers in $city?</h3>
 
       <p>The trust of a customer in a moving company is developed through small things - arrival of the team at the promised time, communication, carefulness while handling belongings and realistic cost estimation.</p>
 
