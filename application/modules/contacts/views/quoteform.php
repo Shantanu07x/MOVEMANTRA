@@ -1,7 +1,7 @@
   <div class="hero-quote-card-container">
             <!-- Card Header -->
             <div class="hero-quote-header">
-              <h2 class="hero-quote-title fs-5">Get Free Moving Quote</h2>
+              <span class="hero-quote-title fs-5">Get Free Moving Quote</span>
               <p class="hero-quote-subtitle">घर एवं ऑफिस शिफ्टिंग - सबसे कम दाम में!</p>
             </div>
             
