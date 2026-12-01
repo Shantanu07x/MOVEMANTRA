@@ -70,6 +70,95 @@
      return false;
     }
  </script>
+ <script type="application/ld+json">
+    {
+      "@context": "http://schema.org",
+      "@type": "Organization",
+      "name": "<?= $company3?>",
+      "url": "<?= @$url ?>",
+      "logo": "<?= base_url()?>assets/images/logo/favicon.png"
+    }
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "http://schema.org",
+      "@type": "LocalBusiness",
+      "name": "<?= $company3?>",
+      "url": "<?= @$url ?>",
+      "image": ["<?= base_url()?>assets/images/logo/favicon.png"],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "  
+        <?=$address1?>",
+        "addressLocality": "<?=$address2?>",
+        "postalCode": "<?=$postalCode?>",
+        "addressRegion": "<?=$addressRegion?>",
+        "addressCountry": "India"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "<?=$ratingValue?>",
+        "ratingCount": "<?=$ratingCount?>",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
+      "review": [{
+        "@type": "Review",
+        "datePublished": "<?=$datePublished?>",
+        "reviewBody": "<?=$reviewBody?>",
+        "author": {
+          "@type": "Person",
+          "name": "<?=$reviewperson?>"
+        }
+      }],
+      "paymentAccepted": ["Cash", "Master Card", "Visa Card", "Debit Cards", "Cheques", "Credit Card"],
+      "priceRange": "500 - 40000",
+      "telephone": "<?=$phone?>",
+      "email": "<?= $mail?>"
+    }
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "http://schema.org",
+      "@type": "Product",
+      "sku": "<?=$sku?>",
+      "mpn": "<?=$mpn?>",
+      "name": "Packers and Movers Services in <?= $city?>",
+      "image": "<?= $img?>",
+      "description": "<?= @$description?>",
+      "url": "<?= @$url ?>",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "<?=$ratingValue?>",
+        "ratingCount": "<?=$ratingCount?>"
+      },
+      "review": {
+        "@type": "Review",
+        "reviewRating": {
+          "@type": "Rating",
+          "ratingValue": "<?=$ratingValue?>",
+          "bestRating": "5"
+        },
+        "author": {
+          "@type": "Person",
+          "name": "<?= $company3?>"
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "4999.00",
+        "priceCurrency": "INR",
+        "priceValidUntil": "<?= date("Y-m-")?>30",
+        "availability": "https://schema.org/InStock",
+        "url": "<?= @$url ?>"
+      },
+      "brand": {
+        "@type": "Brand",
+        "name": "<?= $company3?>",
+        "image": "<?= $img?>"
+      }
+    }
+  </script>
 
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
