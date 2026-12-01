@@ -52,7 +52,7 @@
               RS
             </div>
             <div>
-              <h5 class="mb-0 fw-extrabold text-dark-navy fs-6">Rahul Sharma</h5>
+              <span class="mb-0 fw-extrabold text-dark-navy fs-6">Rahul Sharma</span>
               <small class="text-muted extra-small d-flex align-items-center gap-1">
                 <i class="bi bi-geo-alt-fill text-secondry"></i> <?= $city ?>
               </small>
@@ -93,7 +93,7 @@
               NV
             </div>
             <div>
-              <h5 class="mb-0 fw-extrabold text-dark-navy fs-6">Neha Verma</h5>
+              <span class="mb-0 fw-extrabold text-dark-navy fs-6">Neha Verma</span>
               <small class="text-muted extra-small d-flex align-items-center gap-1">
                 <i class="bi bi-geo-alt-fill text-secondry"></i> <?= $city ?>
               </small>
@@ -134,7 +134,7 @@
               AK
             </div>
             <div>
-              <h5 class="mb-0 fw-extrabold text-dark-navy fs-6">Amit Kumar</h5>
+              <span class="mb-0 fw-extrabold text-dark-navy fs-6">Amit Kumar</span>
               <small class="text-muted extra-small d-flex align-items-center gap-1">
                 <i class="bi bi-geo-alt-fill text-secondry"></i> <?= $city ?>
               </small>
