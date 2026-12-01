@@ -46,9 +46,9 @@ $faqs = [
         <span class="text-uppercase text-secondry section-tag-title">FAQS</span>
         <span class="header-line right-line"></span>
       </div>
-      <h2 class="fw-extrabold text-dark-navy display-6 mb-0">
+      <h3 class="fw-extrabold text-dark-navy display-6 mb-0">
         Frequently Asked Questions
-      </h2>
+      </h3>
     </div>
 
     <!-- 3D Graphic + Accordion Layout (Full Width) -->
@@ -68,7 +68,7 @@ $faqs = [
             $isOpen = ($index === 0);
           ?>
             <div class="accordion-item bg-white border rounded-3 mb-3 overflow-hidden shadow-2xs">
-              <h3 class="accordion-header" id="heading-<?= $index ?>">
+              <span class="accordion-header" id="heading-<?= $index ?>">
                 <button class="accordion-button <?= $isOpen ? '' : 'collapsed' ?> fw-bold text-dark-navy fs-6 py-3 px-4" 
                         type="button" 
                         data-bs-toggle="collapse" 
@@ -77,7 +77,7 @@ $faqs = [
                         aria-controls="collapse-<?= $index ?>">
                   <?= htmlspecialchars($faq['question']) ?>
                 </button>
-              </h3>
+              </span>
               <div id="collapse-<?= $index ?>" 
                    class="accordion-collapse collapse <?= $isOpen ? 'show' : '' ?>" 
                    aria-labelledby="heading-<?= $index ?>" 
