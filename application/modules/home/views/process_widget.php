@@ -16,9 +16,9 @@
         <span class="text-uppercase text-cyan-glow section-tag-title">OUR PROCESS</span>
         <span class="header-line right-line"></span>
       </div>
-      <h2 class="fw-extrabold text-white display-6 mb-0">
+      <h4 class="fw-extrabold text-white display-6 mb-0">
         A Seamless 6-Step Moving Experience
-      </h2>
+      </h4>
     </div>
 
     <!-- 2. 6-STEP PROCESS FLOW ROW -->
@@ -55,7 +55,7 @@
               </div>
               <span class="step-badge-pill">01</span>
             </div>
-            <h3 class="fw-extrabold text-white process-step-title mb-2">Get a Quote</h3>
+            <span class="fw-extrabold text-white process-step-title mb-2">Get a Quote</span>
             <p class="process-step-desc">Share your requirements with us and get the best moving quote.</p>
           </div>
         </div>
@@ -86,7 +86,7 @@
               </div>
               <span class="step-badge-pill">02</span>
             </div>
-            <h3 class="fw-extrabold text-white process-step-title mb-2">Packing</h3>
+            <span class="fw-extrabold text-white process-step-title mb-2">Packing</span>
             <p class="process-step-desc">We use premium quality materials to pack your belongings safely.</p>
           </div>
         </div>
@@ -110,8 +110,8 @@
                   </defs>
                   <rect x="4" y="10" width="26" height="20" rx="3" fill="url(#pGrad3)"/>
                   <rect x="6" y="12" width="22" height="16" rx="2" fill="#0284c7" opacity="0.3"/>
-                  <path d="M30 16h8a3 3 0 0 1 2.4 1.2l3.6 4.8v8H30V16z" fill="#0284c7"/>
-                  <path d="M33 18h4l2.5 3.5H33V18z" fill="#38bdf8"/>
+                  <path d="M30 16h8a3 3 0 0 1 2.4 1.2l3.6 4.8v8span0V16z" fill="#0284c7"/>
+                  <path d="M33 18h4l2.5 3.5span3V18z" fill="#38bdf8"/>
                   <circle cx="12" cy="32" r="5" fill="#0f172a"/>
                   <circle cx="12" cy="32" r="2" fill="#38bdf8"/>
                   <circle cx="34" cy="32" r="5" fill="#0f172a"/>
@@ -121,7 +121,7 @@
               </div>
               <span class="step-badge-pill">03</span>
             </div>
-            <h3 class="fw-extrabold text-white process-step-title mb-2">Transportation</h3>
+            <span class="fw-extrabold text-white process-step-title mb-2">Transportation</span>
             <p class="process-step-desc">We transport your goods safely to your new destination.</p>
           </div>
         </div>
@@ -154,7 +154,7 @@
               </div>
               <span class="step-badge-pill">04</span>
             </div>
-            <h3 class="fw-extrabold text-white process-step-title mb-2">Loading</h3>
+            <span class="fw-extrabold text-white process-step-title mb-2">Loading</span>
             <p class="process-step-desc">Our team carefully loads your items with the right equipment.</p>
           </div>
         </div>
@@ -186,7 +186,7 @@
               </div>
               <span class="step-badge-pill">05</span>
             </div>
-            <h3 class="fw-extrabold text-white process-step-title mb-2">Delivery</h3>
+            <span class="fw-extrabold text-white process-step-title mb-2">Delivery</span>
             <p class="process-step-desc">Your belongings are delivered on time at your new location.</p>
           </div>
         </div>
@@ -215,7 +215,7 @@
               </div>
               <span class="step-badge-pill">06</span>
             </div>
-            <h3 class="fw-extrabold text-white process-step-title mb-2">Happy You!</h3>
+            <span class="fw-extrabold text-white process-step-title mb-2">Happy You!</span>
             <p class="process-step-desc">We ensure you have a smooth, stress-free moving experience.</p>
           </div>
         </div>
