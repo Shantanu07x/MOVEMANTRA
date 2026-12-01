@@ -28,7 +28,7 @@
             <i class="bi bi-clipboard2-check-fill"></i>
           </div>
         </div>
-        <h5 class="fw-extrabold text-dark-navy mb-2 fs-6">Free Survey &amp; Quote</h5>
+        <span class="fw-extrabold text-dark-navy mb-2 fs-6">Free Survey &amp; Quote</span>
         <p class="pm-process-desc-v2 text-secondary extra-small mb-0">
           Share your moving details or schedule a quick home survey in <?= $city ?> to get an accurate, transparent cost estimate.
         </p>
@@ -45,7 +45,7 @@
             <i class="bi bi-box-seam-fill"></i>
           </div>
         </div>
-        <h5 class="fw-extrabold text-dark-navy mb-2 fs-6">Multi-Layer Packing</h5>
+        <span class="fw-extrabold text-dark-navy mb-2 fs-6">Multi-Layer Packing</span>
         <p class="pm-process-desc-v2 text-secondary extra-small mb-0">
           Our trained crew arrives with heavy-duty cartons, bubble wraps, and foam covers to safely pack your household items.
         </p>
@@ -62,7 +62,7 @@
             <i class="bi bi-truck-front-fill"></i>
           </div>
         </div>
-        <h5 class="fw-extrabold text-dark-navy mb-2 fs-6">Safe GPS Transit</h5>
+        <span class="fw-extrabold text-dark-navy mb-2 fs-6">Safe GPS Transit</span>
         <p class="pm-process-desc-v2 text-secondary extra-small mb-0">
           Goods are carefully loaded onto dedicated GPS-tracked vehicles and transported safely across <?= $city ?> or nationwide.
         </p>
@@ -79,7 +79,7 @@
             <i class="bi bi-house-check-fill"></i>
           </div>
         </div>
-        <h5 class="fw-extrabold text-dark-navy mb-2 fs-6">Doorstep Unpacking</h5>
+        <span class="fw-extrabold text-dark-navy mb-2 fs-6">Doorstep Unpacking</span>
         <p class="pm-process-desc-v2 text-secondary extra-small mb-0">
           We unload, unpack, and arrange your furniture at your new location in <?= $city ?>, ensuring 100% satisfaction.
         </p>
