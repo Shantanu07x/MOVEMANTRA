@@ -101,7 +101,7 @@
               <i class="bi bi-geo-alt-fill fs-4"></i>
             </div>
             <div>
-              <h4 class="fw-bold text-dark-navy mb-0 fs-3 lh-1"><?= !empty($yearsExperience) ? $yearsExperience : '10+' ?></h4>
+              <span class="fw-bold text-dark-navy mb-0 fs-3 lh-1"><?= !empty($yearsExperience) ? $yearsExperience : '10+' ?></span>
               <span class="extra-small text-muted fw-semibold text-nowrap">Years of Experience</span>
             </div>
           </div>
@@ -113,7 +113,7 @@
               <i class="bi bi-people-fill fs-4"></i>
             </div>
             <div>
-              <h4 class="fw-bold text-dark-navy mb-0 fs-3 lh-1"><?= !empty($happyClients) ? $happyClients : '25K+' ?></h4>
+              <span class="fw-bold text-dark-navy mb-0 fs-3 lh-1"><?= !empty($happyClients) ? $happyClients : '25K+' ?></span>
               <span class="extra-small text-muted fw-semibold text-nowrap">Happy Customers</span>
             </div>
           </div>
@@ -125,7 +125,7 @@
               <i class="bi bi-pin-map-fill fs-4"></i>
             </div>
             <div>
-              <h4 class="fw-bold text-dark-navy mb-0 fs-3 lh-1"><?= !empty($citiesCovered) ? $citiesCovered : '500+' ?></h4>
+              <span class="fw-bold text-dark-navy mb-0 fs-3 lh-1"><?= !empty($citiesCovered) ? $citiesCovered : '500+' ?></span>
               <span class="extra-small text-muted fw-semibold text-nowrap">Cities Covered</span>
             </div>
           </div>
@@ -137,7 +137,7 @@
               <i class="bi bi-shield-check fs-4"></i>
             </div>
             <div>
-              <h4 class="fw-bold text-dark-navy mb-0 fs-3 lh-1"><?= !empty($satisfactionRate) ? $satisfactionRate : '99%' ?></h4>
+              <span class="fw-bold text-dark-navy mb-0 fs-3 lh-1"><?= !empty($satisfactionRate) ? $satisfactionRate : '99%' ?></span>
               <span class="extra-small text-muted fw-semibold text-nowrap">On-Time Delivery</span>
             </div>
           </div>
@@ -149,7 +149,7 @@
               <i class="bi bi-headset fs-4"></i>
             </div>
             <div>
-              <h4 class="fw-bold text-dark-navy mb-0 fs-3 lh-1">24/7</h4>
+              <span class="fw-bold text-dark-navy mb-0 fs-3 lh-1">24/7</span>
               <span class="extra-small text-muted fw-semibold text-nowrap">Customer Support</span>
             </div>
           </div>
@@ -158,4 +158,4 @@
     </div>
   </div>
 </section>
-
+
