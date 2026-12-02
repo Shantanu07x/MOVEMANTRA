@@ -40,73 +40,73 @@
   <div class="tab-content" id="priceTabContent">
 
     <!-- TAB 1: LOCAL HOUSEHOLD SHIFTING CHARGES -->
-    <div class="tab-pane fade show active" id="local-price" role="tabpanel" aria-labelledby="local-tab">
-      <div class="pm-table-wrapper rounded-4 overflow-hidden border bg-white shadow-sm">
-        <div class="table-responsive">
-          <table class="table pm-pricing-table align-middle mb-0">
-            <thead>
-              <tr>
-                <th>Shifting Type / Home Size</th>
-                <th>Packing Charges</th>
-                <th>Labor &amp; Handling</th>
-                <th>Transport / Truck</th>
-                <th>Total Estimated Cost</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>
-                  <div class="d-flex align-items-center gap-2">
-                    <span class="pm-table-badge bg-primary-subtle text-primary fw-bold">1 BHK</span>
-                    <span class="fw-bold text-dark-navy">Small House Shifting</span>
-                  </div>
-                </td>
-                <td>₹1,500 - ₹3,000</td>
-                <td>₹1,200 - ₹2,500</td>
-                <td>₹1,800 - ₹3,500</td>
-                <td><span class="pm-price-highlight fw-extrabold">₹4,500 - ₹9,000</span></td>
-              </tr>
-              <tr>
-                <td>
-                  <div class="d-flex align-items-center gap-2">
-                    <span class="pm-table-badge bg-info-subtle text-info-emphasis fw-bold">2 BHK</span>
-                    <span class="fw-bold text-dark-navy">Standard Apartment</span>
-                  </div>
-                </td>
-                <td>₹2,800 - ₹5,500</td>
-                <td>₹2,500 - ₹4,500</td>
-                <td>₹2,700 - ₹5,000</td>
-                <td><span class="pm-price-highlight fw-extrabold">₹8,000 - ₹15,000</span></td>
-              </tr>
-              <tr>
-                <td>
-                  <div class="d-flex align-items-center gap-2">
-                    <span class="pm-table-badge bg-success-subtle text-success fw-bold">3 BHK</span>
-                    <span class="fw-bold text-dark-navy">Large Home Shifting</span>
-                  </div>
-                </td>
-                <td>₹4,500 - ₹8,500</td>
-                <td>₹3,500 - ₹6,500</td>
-                <td>₹4,000 - ₹7,000</td>
-                <td><span class="pm-price-highlight fw-extrabold">₹12,000 - ₹22,000</span></td>
-              </tr>
-              <tr>
-                <td>
-                  <div class="d-flex align-items-center gap-2">
-                    <span class="pm-table-badge bg-warning-subtle text-warning-emphasis fw-bold">4+ BHK / Villa</span>
-                    <span class="fw-bold text-dark-navy">Premium Villa Relocation</span>
-                  </div>
-                </td>
-                <td>₹7,000 - ₹14,000</td>
-                <td>₹5,500 - ₹10,000</td>
-                <td>₹6,500 - ₹12,000</td>
-                <td><span class="pm-price-highlight fw-extrabold">₹19,000 - ₹36,000</span></td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
+<div class="tab-pane fade show active" id="local-price" role="tabpanel" aria-labelledby="local-tab">
+  <div class="pm-table-wrapper rounded-4 overflow-hidden border bg-white shadow-sm">
+    <div class="table-responsive">
+      <table class="table pm-pricing-table align-middle mb-0">
+        <thead>
+          <tr>
+            <th>Shifting Type / Home Size</th>
+            <th>Packing Charges</th>
+            <th>Labor &amp; Handling</th>
+            <th>Transport / Truck</th>
+            <th>Total Estimated Cost</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <div class="d-flex align-items-center gap-2">
+                <span class="pm-table-badge bg-primary text-white fw-bold">1 BHK</span>
+                <span class="fw-bold text-dark-navy">Small House Shifting</span>
+              </div>
+            </td>
+            <td>₹1,500 - ₹3,000</td>
+            <td>₹1,200 - ₹2,500</td>
+            <td>₹1,800 - ₹3,500</td>
+            <td><span class="pm-price-highlight fw-extrabold">₹4,500 - ₹9,000</span></td>
+          </tr>
+          <tr>
+            <td>
+              <div class="d-flex align-items-center gap-2">
+                <span class="pm-table-badge text-bg-primary fw-bold">2 BHK</span>
+                <span class="fw-bold text-dark-navy">Standard Apartment</span>
+              </div>
+            </td>
+            <td>₹2,800 - ₹5,500</td>
+            <td>₹2,500 - ₹4,500</td>
+            <td>₹2,700 - ₹5,000</td>
+            <td><span class="pm-price-highlight fw-extrabold">₹8,000 - ₹15,000</span></td>
+          </tr>
+          <tr>
+            <td>
+              <div class="d-flex align-items-center gap-2">
+                <span class="pm-table-badge bg-success text-white fw-bold">3 BHK</span>
+                <span class="fw-bold text-dark-navy">Large Home Shifting</span>
+              </div>
+            </td>
+            <td>₹4,500 - ₹8,500</td>
+            <td>₹3,500 - ₹6,500</td>
+            <td>₹4,000 - ₹7,000</td>
+            <td><span class="pm-price-highlight fw-extrabold">₹12,000 - ₹22,000</span></td>
+          </tr>
+          <tr>
+            <td>
+              <div class="d-flex align-items-center gap-2">
+                <span class="pm-table-badge bg-warning text-dark fw-bold">4+ BHK / Villa</span>
+                <span class="fw-bold text-dark-navy">Premium Villa Relocation</span>
+              </div>
+            </td>
+            <td>₹7,000 - ₹14,000</td>
+            <td>₹5,500 - ₹10,000</td>
+            <td>₹6,500 - ₹12,000</td>
+            <td><span class="pm-price-highlight fw-extrabold">₹19,000 - ₹36,000</span></td>
+          </tr>
+        </tbody>
+      </table>
     </div>
+  </div>
+</div>
 
     <!-- TAB 2: INTERCITY / INTERSTATE RELOCATION CHARGES -->
     <div class="tab-pane fade" id="intercity-price" role="tabpanel" aria-labelledby="intercity-tab">
