@@ -40,11 +40,12 @@
   </div>
 
   <!-- Review Cards Grid -->
-  <div class="row g-4 mb-4">
-    
+ <div class="row g-4 mb-4">
+
     <!-- Review Card 1 -->
     <div class="col-lg-4 col-md-6">
       <div class="pm-rev-card-v2 rounded-4 p-4 border h-100 bg-white shadow-sm position-relative d-flex flex-column justify-content-between">
+
         <!-- Top Row: Customer Info & Rating -->
         <div class="d-flex align-items-center justify-content-between mb-3">
           <div class="d-flex align-items-center gap-3">
@@ -54,7 +55,8 @@
             <div>
               <span class="mb-0 fw-extrabold text-dark-navy fs-6">Rahul Sharma</span>
               <small class="text-muted extra-small d-flex align-items-center gap-1">
-                <i class="bi bi-geo-alt-fill text-secondry"></i> <?= $city ?>
+                <i class="bi bi-geo-alt-fill text-primary"></i>
+                <span class="text-bg-primary rounded-pill px-2 py-1"><?= $city ?></span>
               </small>
             </div>
           </div>
@@ -70,12 +72,12 @@
           <p class="pm-rev-text-v2 mb-3 text-secondary">
             "The team arrived in time and handled our household items with great care. The packing was fine and the move was carried out without unnecessary delays."
           </p>
-          
+
           <div class="d-flex align-items-center justify-content-between pt-2 border-top extra-small">
-            <span class="fw-bold text-secondry">
+            <span class="text-bg-primary rounded-pill px-2 py-1">
               <i class="bi bi-house-door-fill me-1"></i> Home Shifting
             </span>
-            <span class="text-success fw-bold">
+            <span class="text-bg-primary rounded-pill px-2 py-1">
               <i class="bi bi-check-circle-fill me-1"></i> <?= $city ?>
             </span>
           </div>
@@ -86,6 +88,7 @@
     <!-- Review Card 2 -->
     <div class="col-lg-4 col-md-6">
       <div class="pm-rev-card-v2 rounded-4 p-4 border h-100 bg-white shadow-sm position-relative d-flex flex-column justify-content-between">
+
         <!-- Top Row: Customer Info & Rating -->
         <div class="d-flex align-items-center justify-content-between mb-3">
           <div class="d-flex align-items-center gap-3">
@@ -95,7 +98,8 @@
             <div>
               <span class="mb-0 fw-extrabold text-dark-navy fs-6">Neha Verma</span>
               <small class="text-muted extra-small d-flex align-items-center gap-1">
-                <i class="bi bi-geo-alt-fill text-secondry"></i> <?= $city ?>
+                <i class="bi bi-geo-alt-fill text-primary"></i>
+                <span class="text-bg-primary rounded-pill px-2 py-1"><?= $city ?></span>
               </small>
             </div>
           </div>
@@ -111,12 +115,12 @@
           <p class="pm-rev-text-v2 mb-3 text-secondary">
             "Shifting of our 2BHK within <?= $city ?>. I was mainly concerned about the TV and glass items. The staff packed them properly and explained everything."
           </p>
-          
+
           <div class="d-flex align-items-center justify-content-between pt-2 border-top extra-small">
-            <span class="fw-bold text-secondry">
+            <span class="text-bg-primary rounded-pill px-2 py-1">
               <i class="bi bi-box-seam-fill me-1"></i> 2BHK Shifting
             </span>
-            <span class="text-success fw-bold">
+            <span class="text-bg-primary rounded-pill px-2 py-1">
               <i class="bi bi-check-circle-fill me-1"></i> <?= $city ?>
             </span>
           </div>
@@ -127,6 +131,7 @@
     <!-- Review Card 3 -->
     <div class="col-lg-4 col-md-12">
       <div class="pm-rev-card-v2 rounded-4 p-4 border h-100 bg-white shadow-sm position-relative d-flex flex-column justify-content-between">
+
         <!-- Top Row: Customer Info & Rating -->
         <div class="d-flex align-items-center justify-content-between mb-3">
           <div class="d-flex align-items-center gap-3">
@@ -136,7 +141,8 @@
             <div>
               <span class="mb-0 fw-extrabold text-dark-navy fs-6">Amit Kumar</span>
               <small class="text-muted extra-small d-flex align-items-center gap-1">
-                <i class="bi bi-geo-alt-fill text-secondry"></i> <?= $city ?>
+                <i class="bi bi-geo-alt-fill text-primary"></i>
+                <span class="text-bg-primary rounded-pill px-2 py-1"><?= $city ?></span>
               </small>
             </div>
           </div>
@@ -152,12 +158,12 @@
           <p class="pm-rev-text-v2 mb-3 text-secondary">
             "Good experience overall. The workers were polite and didn't leave us guessing about the loading and unloading process."
           </p>
-          
+
           <div class="d-flex align-items-center justify-content-between pt-2 border-top extra-small">
-            <span class="fw-bold text-secondry">
+            <span class="text-bg-primary rounded-pill px-2 py-1">
               <i class="bi bi-truck me-1"></i> Relocation Service
             </span>
-            <span class="text-success fw-bold">
+            <span class="text-bg-primary rounded-pill px-2 py-1">
               <i class="bi bi-check-circle-fill me-1"></i> <?= $city ?>
             </span>
           </div>
@@ -165,7 +171,7 @@
       </div>
     </div>
 
-  </div>
+</div>
 
   <!-- Disclaimer / Illustrative Note -->
   <div class="p-3 rounded-3 bg-light border text-center">
