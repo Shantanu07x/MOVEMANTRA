@@ -91,40 +91,101 @@
           </div>
         </div>
 
-        <!-- STEP 03: Transportation -->
-        <div class="col-6 col-md-4 col-lg-2">
-          <div class="process-step-item h-100">
-            <div class="process-hexagon-wrap position-relative mx-auto mb-3">
-              <svg class="hexagon-svg-layer" viewBox="0 0 110 125" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <polygon points="55 3, 107 32, 107 93, 55 122, 3 93, 3 32" stroke="#38bdf8" stroke-width="2" fill="none"/>
-                <polygon points="55 7, 103 34, 103 91, 55 118, 7 91, 7 34" fill="#031b46" stroke="#0284c7" stroke-width="1.5"/>
-                <polygon points="55 13, 97 37, 97 88, 55 112, 13 88, 13 37" fill="#ffffff"/>
-              </svg>
-              <div class="hexagon-content d-flex align-items-center justify-content-center">
-                <svg viewBox="0 0 48 48" width="52" height="52" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <defs>
-                    <linearGradient id="pGrad3" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
-                      <stop offset="0%" stop-color="#0284c7"/>
-                      <stop offset="100%" stop-color="#071c3d"/>
-                    </linearGradient>
-                  </defs>
-                  <rect x="4" y="10" width="26" height="20" rx="3" fill="url(#pGrad3)"/>
-                  <rect x="6" y="12" width="22" height="16" rx="2" fill="#0284c7" opacity="0.3"/>
-                  <path d="M30 16h8a3 3 0 0 1 2.4 1.2l3.6 4.8v8span0V16z" fill="#0284c7"/>
-                  <path d="M33 18h4l2.5 3.5span3V18z" fill="#38bdf8"/>
-                  <circle cx="12" cy="32" r="5" fill="#0f172a"/>
-                  <circle cx="12" cy="32" r="2" fill="#38bdf8"/>
-                  <circle cx="34" cy="32" r="5" fill="#0f172a"/>
-                  <circle cx="34" cy="32" r="2" fill="#38bdf8"/>
-                  <path d="M1 14h2M1 20h2M1 26h2" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
-                </svg>
-              </div>
-              <span class="step-badge-pill">03</span>
-            </div>
-            <span class="fw-extrabold text-white process-step-title mb-2">Transportation</span>
-            <p class="process-step-desc">We transport your goods safely to your new destination.</p>
-          </div>
-        </div>
+       
+<!-- STEP 03: Transportation -->
+<div class="col-6 col-md-4 col-lg-2">
+  <div class="process-step-item h-100">
+    <div class="process-hexagon-wrap position-relative mx-auto mb-3">
+
+      <svg class="hexagon-svg-layer"
+           viewBox="0 0 110 125"
+           fill="none"
+           xmlns="http://www.w3.org/2000/svg">
+        <polygon points="55 3, 107 32, 107 93, 55 122, 3 93, 3 32"
+                 stroke="#38bdf8"
+                 stroke-width="2"
+                 fill="none"/>
+
+        <polygon points="55 7, 103 34, 103 91, 55 118, 7 91, 7 34"
+                 fill="#031b46"
+                 stroke="#0284c7"
+                 stroke-width="1.5"/>
+
+        <polygon points="55 13, 97 37, 97 88, 55 112, 13 88, 13 37"
+                 fill="#ffffff"/>
+      </svg>
+
+      <div class="hexagon-content d-flex align-items-center justify-content-center">
+
+        <svg viewBox="0 0 48 48"
+             width="52"
+             height="52"
+             fill="none"
+             xmlns="http://www.w3.org/2000/svg">
+
+          <defs>
+            <linearGradient id="pGrad3"
+                            x1="0"
+                            y1="0"
+                            x2="48"
+                            y2="48"
+                            gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#0284c7"/>
+              <stop offset="100%" stop-color="#071c3d"/>
+            </linearGradient>
+          </defs>
+
+          <!-- Truck Body -->
+          <rect x="4" y="10" width="26" height="20"
+                rx="3" fill="url(#pGrad3)"/>
+
+          <rect x="6" y="12" width="22" height="16"
+                rx="2" fill="#0284c7" opacity="0.3"/>
+
+          <!-- Truck Cabin -->
+          <path d="M30 16 H38
+                   A3 3 0 0 1 40.4 17.2
+                   L44 22 V28
+                   H30 Z"
+                fill="#0284c7"/>
+
+          <!-- Cabin Window -->
+          <path d="M33 18 H37
+                   L39.5 21.5
+                   H33 Z"
+                fill="#38bdf8"/>
+
+          <!-- Wheels -->
+          <circle cx="12" cy="32" r="5" fill="#0f172a"/>
+          <circle cx="12" cy="32" r="2" fill="#38bdf8"/>
+
+          <circle cx="34" cy="32" r="5" fill="#0f172a"/>
+          <circle cx="34" cy="32" r="2" fill="#38bdf8"/>
+
+          <!-- Motion Lines -->
+          <path d="M1 14 H3 M1 20 H3 M1 26 H3"
+                stroke="#38bdf8"
+                stroke-width="2"
+                stroke-linecap="round"/>
+
+        </svg>
+
+      </div>
+
+      <span class="step-badge-pill">03</span>
+    </div>
+
+    <span class="fw-extrabold text-white process-step-title mb-2">
+      Transportation
+    </span>
+
+    <p class="process-step-desc">
+      We transport your goods safely to your new destination.
+    </p>
+
+  </div>
+</div>
+
 
         <!-- STEP 04: Loading -->
         <div class="col-6 col-md-4 col-lg-2">
